@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Headroom – Support</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121614);--ink:light-dark(#16191a,#e9eeec);--soft:light-dark(#5b6563,#a7b2af);--line:light-dark(#e3e7e6,#2a312f);--acc:light-dark(#11815a,#4fd39a)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,sans-serif;overflow-x:clip}
+main{max-width:720px;margin:0 auto;padding:clamp(28px,5vw,56px) max(5vw,18px) 64px}
+h1{font-size:clamp(30px,5vw,40px);line-height:1.08;margin:0 0 10px;text-wrap:balance}
+h2{font-size:24px;line-height:1.2;margin:44px 0 8px}
+h3{font-size:17px;margin:26px 0 4px}
+p,li{margin:6px 0}ul{padding-inline-start:20px}
+a{color:var(--acc)}
+.lead{color:var(--soft);font-size:17px;margin:0 0 18px}
+.nav{display:flex;flex-wrap:wrap;gap:8px 16px;padding:12px 0;border-block:1px solid var(--line);margin:18px 0 6px}
+.nav a{text-decoration:none;font-weight:600;white-space:nowrap}
+.mark{display:flex;gap:4px;align-items:flex-end;height:28px;margin-bottom:18px}
+.mark i{display:block;width:8px;border-radius:2px;background:var(--acc)}
+.box{border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.note{color:var(--soft);font-size:14px}
+hr{border:0;border-top:1px solid var(--line);margin:56px 0 0}
+</style>
+</head>
+<body>
+<main>
+<div class="mark" aria-hidden="true"><i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:100%;opacity:.35"></i></div>
+<h1>Headroom Family Budget</h1>
+<p class="lead">Support · Hilfe</p>
+<nav class="nav" aria-label="Sections">
+  <a href="#support">Support</a><a href="#hilfe">Hilfe (Deutsch)</a><a href="../privacy/">Privacy policy</a>
+</nav>
+
+<section id="support">
+<h2>Support</h2>
+<p>Questions, a problem or an idea? Write to <a href="mailto:mika84-dev@outlook.com">mika84-dev@outlook.com</a> (mika84-dev@outlook.com). Answers usually come within two working days.</p>
+<h3>Restore a purchase</h3>
+<p>Open Headroom → Settings → Headroom Plus → Restore purchases. Use the same Apple Account you bought with.</p>
+<h3>Cancel or change a subscription</h3>
+<p>On your iPhone: Settings → your name → Subscriptions → Headroom Plus, or in Headroom → Settings → Headroom Plus → Manage subscription. Cancel at least 24 hours before the end of the period.</p>
+<h3>Where is my data?</h3>
+<p>On your iPhone and, if iCloud is on, in your own private iCloud. Nothing is stored on our servers – we don't run any. Deleting the app removes the data on the iPhone; iCloud data can be removed in iPhone Settings → your name → iCloud.</p>
+<h3>A photographed product isn't recognised</h3>
+<p>Recognising products from a photo needs Apple Intelligence (iPhone 15 Pro or newer, switched on in Settings → Apple Intelligence &amp; Siri; after switching it on, the iPhone downloads it first). Without it, type the product name or scan the barcode on the box – prices are then looked up the same way.</p>
+<h3>Connect your bank (optional)</h3>
+<p>Headroom reads balances and transactions through SimpleFIN, a read-only service you set up yourself. Headroom never sees your bank password and can't move money.</p>
+<ol>
+<li><strong>Create an account with the service for your banks:</strong> <a href="https://bridge.simplefin.org">SimpleFIN Bridge</a> for US banks (about $1.50 a month or $15 a year, paid to SimpleFIN) or <a href="https://synci.io">Synci</a> for European banks (see Synci's prices). Connect your banks there.</li>
+<li><strong>Create a setup token:</strong> in SimpleFIN Bridge under My Account → Apps → New Connection → Create Setup Token; in Synci under Destinations → SimpleFIN → new connection. Copy the token.</li>
+<li><strong>Paste it in Headroom:</strong> Settings → Connections → Bank connection (SimpleFIN), paste the token and tap Connect. The token works only once; Headroom keeps the access key in the iPhone's Keychain.</li>
+</ol>
+<p>New transactions open in a review screen first, and you decide what is added. Banks update about once a day. If a bank login expires, renew it in your SimpleFIN or Synci account. Without a bank connection, you can import a CSV statement from your online banking instead (Settings → Connections → Import bank or PayPal statement).</p>
+<h3>Sharing budgets with family</h3>
+<p>Settings → Users &amp; sharing: add a person, show them the QR code, and they join with Headroom on their own iPhone. They see only the budgets you choose.</p>
+</section>
+
+<hr>
+
+<section id="hilfe" lang="de">
+<h2>Hilfe</h2>
+<p>Fragen, ein Problem oder eine Idee? Schreib an <a href="mailto:mika84-dev@outlook.com">mika84-dev@outlook.com</a> (mika84-dev@outlook.com). Eine Antwort kommt meist innerhalb von zwei Werktagen.</p>
+<h3>Kauf wiederherstellen</h3>
+<p>Headroom → Einstellungen → Headroom Plus → Käufe wiederherstellen. Nutze denselben Apple Account wie beim Kauf.</p>
+<h3>Abo kündigen oder ändern</h3>
+<p>Auf dem iPhone: Einstellungen → dein Name → Abonnements → Headroom Plus, oder in Headroom → Einstellungen → Headroom Plus → Abo verwalten. Kündige spätestens 24 Stunden vor Ende des Zeitraums.</p>
+<h3>Wo sind meine Daten?</h3>
+<p>Auf deinem iPhone und, wenn iCloud eingeschaltet ist, in deiner eigenen privaten iCloud. Auf unseren Servern wird nichts gespeichert – wir betreiben keine. Wenn du die App löschst, sind die Daten auf dem iPhone weg; iCloud-Daten löschst du unter Einstellungen → dein Name → iCloud.</p>
+<h3>Ein fotografiertes Produkt wird nicht erkannt</h3>
+<p>Die Erkennung von Produkten auf Fotos braucht Apple Intelligence (iPhone 15 Pro oder neuer, eingeschaltet unter Einstellungen → Apple Intelligence &amp; Siri; nach dem Einschalten lädt das iPhone es erst herunter). Ohne gib den Produktnamen ein oder scanne den Barcode auf der Verpackung – die Preise werden dann genauso gesucht.</p>
+<h3>Bank verbinden (optional)</h3>
+<p>Headroom liest Kontostände und Umsätze über SimpleFIN, einen Nur-Lese-Dienst, den du selbst einrichtest. Headroom sieht nie dein Bankpasswort und kann kein Geld bewegen.</p>
+<ol>
+<li><strong>Konto beim passenden Dienst anlegen:</strong> <a href="https://synci.io">Synci</a> für europäische Banken (Preise siehe Synci) oder <a href="https://bridge.simplefin.org">SimpleFIN Bridge</a> für US-Banken (ca. 1,50 $ im Monat oder 15 $ im Jahr, direkt an SimpleFIN). Verbinde dort deine Banken.</li>
+<li><strong>Einrichtungs-Token erstellen:</strong> in Synci unter Destinations → SimpleFIN → neue Verbindung; in SimpleFIN Bridge unter My Account → Apps → New Connection → Create Setup Token. Kopiere den Token.</li>
+<li><strong>In Headroom einfügen:</strong> Einstellungen → Verbindungen → Bankverbindung (SimpleFIN), Token einfügen und auf Verbinden tippen. Der Token funktioniert nur einmal; Headroom speichert den Zugangsschlüssel im Schlüsselbund des iPhones.</li>
+</ol>
+<p>Neue Umsätze landen zuerst in einer Prüfansicht, und du entscheidest, was übernommen wird. Die Banken aktualisieren etwa einmal am Tag. Läuft ein Bank-Login ab, erneuere ihn in deinem SimpleFIN- oder Synci-Konto. Ohne Bankverbindung kannst du stattdessen einen CSV-Kontoauszug aus dem Online-Banking importieren (Einstellungen → Verbindungen → Bank- oder PayPal-Auszug importieren).</p>
+<h3>Budgets mit der Familie teilen</h3>
+<p>Einstellungen → Benutzer &amp; Teilen: Person hinzufügen, QR-Code zeigen, und sie tritt mit Headroom auf ihrem eigenen iPhone bei. Sie sieht nur die Budgets, die du auswählst.</p>
+</section>
+</main>
+</body>
+</html>
